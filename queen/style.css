@@ -1,0 +1,42 @@
+@charset "UTF-8";
+
+body{
+    background-image: linear-gradient(to right, #F28705, #F2B705);
+    display: flex;
+    height: 100vh;
+    margin: 0%;
+    justify-content: center;
+    align-items: center;
+
+}
+img {
+  display: block;
+  margin: 0 auto;
+}
+
+main{
+    background-color: white;
+    margin: auto;
+    width: 999px;
+    border-radius: 5%;
+    padding: 17px;
+    box-shadow: 10% 10% 10% #E4E28B;
+}
+
+a{
+    color: black;
+}
+.bio{
+    background-color: white;
+    margin: auto;
+    width: 999px;
+    border-radius: 5%;
+    padding: 17px;
+    box-shadow: 15% 15% 15% #858450;
+}
+h1{
+    text-align: center;
+}
+p{
+    text-align: justify;
+}
